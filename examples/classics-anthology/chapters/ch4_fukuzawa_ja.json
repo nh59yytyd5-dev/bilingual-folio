@@ -1,0 +1,49 @@
+[
+  {
+    "kind": "page_break",
+    "page": "1"
+  },
+  {
+    "kind": "chap_head",
+    "page": "1",
+    "en": "学問のすゝめ　初編",
+    "zh": "劝学篇　初编"
+  },
+  {
+    "kind": "para",
+    "page": "1",
+    "en": "「<em><ruby>天<rt>てん</rt></ruby>は<ruby>人<rt>ひと</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>人<rt>ひと</rt></ruby>を<ruby>造<rt>つく</rt></ruby>らず<ruby>人<rt>ひと</rt></ruby>の<ruby>下<rt>した</rt></ruby>に<ruby>人<rt>ひと</rt></ruby>を<ruby>造<rt>つく</rt></ruby>らず</em>」と<ruby>云<rt>い</rt></ruby>えり。<ruby>故<rt>ゆえ</rt></ruby>に<ruby>天<rt>てん</rt></ruby>より<ruby>人<rt>ひと</rt></ruby>を<ruby>生<rt>しょう</rt></ruby>ずるには、<ruby>万人<rt>ばんにん</rt></ruby>は<ruby>万人<rt>ばんにん</rt></ruby><ruby>皆<rt>みな</rt></ruby><ruby>同位<rt>どうい</rt></ruby>にして、<ruby>生<rt>う</rt></ruby>まれながら<ruby>貴賤<rt>きせん</rt></ruby><ruby>上下<rt>じょうげ</rt></ruby>の<ruby>差別<rt>さべつ</rt></ruby>なく、<ruby>万物<rt>ばんぶつ</rt></ruby>の<ruby>霊<rt>れい</rt></ruby>たる<ruby>身<rt>み</rt></ruby>と<ruby>心<rt>こころ</rt></ruby>との<ruby>働<rt>はたら</rt></ruby>きをもって<ruby>天地<rt>てんち</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>にあるよろずの<ruby>物<rt>もの</rt></ruby>を<ruby>資<rt>と</rt></ruby>り、もって<ruby>衣食住<rt>いしょくじゅう</rt></ruby>の<ruby>用<rt>よう</rt></ruby>を<ruby>達<rt>たっ</rt></ruby>し、<ruby>自由自在<rt>じゆうじざい</rt></ruby>、<ruby>互<rt>たが</rt></ruby>いに<ruby>人<rt>ひと</rt></ruby>の<ruby>妨<rt>さまた</rt></ruby>げをなさずして<ruby>各々<rt>おのおの</rt></ruby><ruby>安楽<rt>あんらく</rt></ruby>にこの<ruby>世<rt>よ</rt></ruby>を<ruby>渡<rt>わた</rt></ruby>らしめ<ruby>給<rt>たま</rt></ruby>うの<ruby>趣意<rt>しゅい</rt></ruby>なり。<sup class=\"fn-ref\" data-fn=\"1\">[1]</sup>",
+    "zh": "常言道：“<em>上天不造人上之人，亦不造人下之人。</em>”因此，上天降生世人，万人皆处同等之位，生来并无贵贱上下之别；乃是让人凭藉那作为万物之灵的身心机能，取资天地间的万物以达衣食住用之需，自由自在、彼此互不妨害，使人人皆能安乐度此一生——这便是上天的本意。<sup class=\"fn-ref\" data-fn=\"1\">[1]</sup>",
+    "bg_notes": [
+      {
+        "tag": "思想史背景",
+        "term": "「天は人の上に人を造らず…」与明治启蒙",
+        "body": "1872 年（明治五年）2 月《劝学篇》初编问世，仅初编单册销量即逾二十万册（连伪版计约七十万册，相当于当时日本每五十人便持有一册）。需注意原文末尾作「…と云えり」（“据云／世人有言”）：福泽谕吉并非把这句化用自美国《独立宣言》（<i>All men are created equal</i>）的名言当作自己独创的断言直接抛出，而是先引述天赋平等之理，旋即在下段转入现实中“贫富智愚悬殊从何而来”的实学追问。"
+      }
+    ]
+  },
+  {
+    "kind": "footnote",
+    "num": "1",
+    "page": "1",
+    "en": "<ruby>明治<rt>めいじ</rt></ruby><ruby>五年<rt>ごねん</rt></ruby>（1872）<ruby>慶應義塾<rt>けいおうぎじゅく</rt></ruby><ruby>出版局<rt>しゅっぱんきょく</rt></ruby>刊。<ruby>西洋<rt>せいよう</rt></ruby><ruby>近代<rt>きんだい</rt></ruby>の<ruby>天賦人権<rt>てんぷじんけん</rt></ruby><ruby>思想<rt>しそう</rt></ruby>と<ruby>実学<rt>じつがく</rt></ruby><ruby>精神<rt>せいしん</rt></ruby>を<ruby>平易<rt>へいい</rt></ruby>な<ruby>文体<rt>ぶんたい</rt></ruby>で<ruby>説<rt>と</rt></ruby>いた<ruby>日本<rt>にほん</rt></ruby><ruby>啓蒙期<rt>けいもうき</rt></ruby>の<ruby>代表作<rt>だいひょうさく</rt></ruby>。",
+    "zh": "明治五年（1872）庆应义塾出版局初刊；系以平易晓畅的近代和汉混淆文体阐发西洋天赋人权思想与“实学”精神的日本启蒙时期代表作。"
+  },
+  {
+    "kind": "page_break",
+    "page": "2"
+  },
+  {
+    "kind": "para",
+    "page": "2",
+    "en": "されども<ruby>今<rt>いま</rt></ruby><ruby>広<rt>ひろ</rt></ruby>くこの<ruby>人間世界<rt>にんげんせかい</rt></ruby>を<ruby>見渡<rt>みわた</rt></ruby>すに、かしこき<ruby>人<rt>ひと</rt></ruby>あり、おろかなる<ruby>人<rt>ひと</rt></ruby>あり、<ruby>貧<rt>まず</rt></ruby>しきもあり、<ruby>富<rt>と</rt></ruby>めるもあり、<ruby>貴人<rt>きじん</rt></ruby>もあり、<ruby>下人<rt>げにん</rt></ruby>もありて、その<ruby>有様<rt>ありさま</rt></ruby><ruby>雲<rt>くも</rt></ruby>と<ruby>泥<rt>どろ</rt></ruby>との<ruby>相違<rt>そうい</rt></ruby>あるに<ruby>似<rt>に</rt></ruby>たるは<ruby>何<rt>なん</rt></ruby>ぞや。その<ruby>次第<rt>しだい</rt></ruby><ruby>甚<rt>はなは</rt></ruby>だ<ruby>明<rt>あき</rt></ruby>らかなり。<span class=\"pg-mark\" data-page=\"3\">[p.3]</span>『<ruby>実語教<rt>じつごきょう</rt></ruby>』に、「<ruby>人<rt>ひと</rt></ruby><ruby>学<rt>まな</rt></ruby>ばざれば<ruby>智<rt>ち</rt></ruby>なし、<ruby>智<rt>ち</rt></ruby>なき<ruby>者<rt>もの</rt></ruby>は<ruby>愚人<rt>ぐじん</rt></ruby>なり」とあり。されば<ruby>賢人<rt>けんじん</rt></ruby>と<ruby>愚人<rt>ぐじん</rt></ruby>との<ruby>別<rt>べつ</rt></ruby>は<ruby>学<rt>まな</rt></ruby>ぶと<ruby>学<rt>まな</rt></ruby>ばざるとによりて<ruby>出来<rt>でき</rt></ruby>るものなり。",
+    "zh": "然而，如今放眼纵观这人世间，却有智者与愚者之分，有贫者与富者之别，亦有贵人与下人之差，其境况宛若云泥之别，这究竟是为什么呢？其中道理其实再明白不过。<span class=\"pg-mark\">[p.3]</span>《实语教》有言：“人不学则无智，无智者即为愚人。”由此可见，贤人与愚人的分别，全在于学与不学而已。",
+    "bg_notes": [
+      {
+        "tag": "文献典故",
+        "term": "『実語教』（实语教）与“实学”转换",
+        "body": "《实语教》系平安末期至江户时代日本寺子屋最普及的庶民启蒙蒙书（「山高きが故に貴からず…人学ばざれば智なし」）。福泽谕吉巧妙借用庶民耳熟能详的传统蒙书格言切入，随即在后文批判脱离民生日用的旧式雕虫章句之学，将“学问”重新定义为切合人间普通日用的近代<em>实学</em>（地理、物理、经济、修身与制度之学）。"
+      }
+    ]
+  }
+]
