@@ -367,13 +367,28 @@
     lastClickedMark = m || null;
   }, true);
 
+  function cleanNodeText(n) {
+    if (!n) return '';
+    if (!n.querySelector || !n.querySelector('rt, rp')) return n.textContent || '';
+    var c = n.cloneNode(true);
+    Array.prototype.forEach.call(c.querySelectorAll('rt, rp'), function (x) { if (x.parentNode) x.parentNode.removeChild(x); });
+    return c.textContent || '';
+  }
+  function cleanRangeText(R) {
+    var frag = R.cloneContents();
+    if (frag.querySelectorAll) {
+      Array.prototype.forEach.call(frag.querySelectorAll('rt, rp'), function (x) { if (x.parentNode) x.parentNode.removeChild(x); });
+    }
+    return frag.textContent || '';
+  }
+
   function extractSelectionContext() {
     var s = window.getSelection && window.getSelection();
     var txt = '', node = null, rect = null;
     if (s && !s.isCollapsed && s.rangeCount) {
       var R = s.getRangeAt(0);
       if (R.intersectsNode(doc)) {
-        txt = R.toString().replace(/\s+/g, ' ').trim();
+        txt = cleanRangeText(R).replace(/\s+/g, ' ').trim();
         node = R.startContainer.nodeType === 1 ? R.startContainer : R.startContainer.parentNode;
         var rs = R.getClientRects();
         rect = (rs && rs.length) ? rs[0] : R.getBoundingClientRect();
@@ -382,7 +397,7 @@
       var hid = lastClickedMark.getAttribute('data-hl');
       var ms = hid ? doc.querySelectorAll('mark[data-hl="' + hid + '"]') : [lastClickedMark];
       var parts = [];
-      for (var k = 0; k < ms.length; k++) parts.push(ms[k].textContent || '');
+      for (var k = 0; k < ms.length; k++) parts.push(cleanNodeText(ms[k]));
       txt = parts.join(' ').replace(/\s+/g, ' ').trim();
       node = lastClickedMark;
       rect = lastClickedMark.getBoundingClientRect();
@@ -405,8 +420,8 @@
     if (rowEl) {
       var enBox = rowEl.querySelector('.en'), zhBox = rowEl.querySelector('.zh');
       if (enBox) {
-        var fullEn = (enBox.textContent || '').replace(/\[(?:p\.[ivxlcdm\d]+|\d+|\*)\]/gi, ' ').replace(/\s+/g, ' ').trim();
-        var fullZh = zhBox ? (zhBox.textContent || '').replace(/\[(?:p\.[ivxlcdm\d]+|\d+|\*)\]/gi, '').replace(/\s+/g, ' ').trim() : '';
+        var fullEn = cleanNodeText(enBox).replace(/\[(?:p\.[ivxlcdm\d]+|\d+|\*)\]/gi, ' ').replace(/\s+/g, ' ').trim();
+        var fullZh = zhBox ? cleanNodeText(zhBox).replace(/\[(?:p\.[ivxlcdm\d]+|\d+|\*)\]/gi, '').replace(/\s+/g, ' ').trim() : '';
         var enSents = IS_CJK_SRC ? fullEn.split(/(?<=[。！？!?])/) : fullEn.split(/(?<=[.!?])\s+(?=[A-ZÀ-ŸА-Я‘"«„“(])/);
         var zhSents = fullZh ? fullZh.split(/(?<=[。！？!?])/) : [];
         var hitIdx = -1;
